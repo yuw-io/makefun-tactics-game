@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberline — hold the ash road</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <div id="brand-mark">◆</div>
+      <div>
+        <div id="brand-name">EMBERLINE</div>
+        <div id="brand-sub">hold the ash road</div>
+      </div>
+    </div>
+    <div id="objective-box">
+      <div id="objective-label">OBJECTIVE</div>
+      <div id="objective-text">Rout the ash raiders</div>
+    </div>
+    <div id="turn-box">
+      <div id="turn-label">ROUND 1</div>
+      <div id="phase-label">Your move</div>
+    </div>
+    <div id="top-buttons">
+      <button id="btn-help" class="top-btn" title="How to play (H)">? Help</button>
+      <button id="btn-sound" class="top-btn" title="Sound on/off">♪ Sound</button>
+      <button id="btn-restart" class="top-btn" title="Restart this map">↺ Map</button>
+    </div>
+  </header>
+
+  <div id="ribbon-wrap">
+    <div id="ribbon-label">TURN<br>ORDER</div>
+    <div id="ribbon"></div>
+    <div id="ribbon-note">fastest acts first · click a portrait to inspect</div>
+  </div>
+
+  <main id="stage">
+    <section id="board-wrap">
+      <canvas id="board" width="780" height="600"></canvas>
+      <div id="banner" class="hidden"></div>
+      <div id="toast" class="hidden"></div>
+    </section>
+
+    <aside id="panel">
+      <div id="unit-card"></div>
+      <div id="forecast" class="hidden"></div>
+      <div id="actions"></div>
+      <div id="terrain-card"></div>
+      <div id="log-wrap">
+        <div id="log-title">BATTLE LOG</div>
+        <div id="log"></div>
+      </div>
+    </aside>
+  </main>
+
+  <footer id="hintbar">
+    <span><b>Click</b> unit / blue tile to move</span>
+    <span><b>Red</b> tile = attack range</span>
+    <span><b>Hover</b> enemy = damage forecast</span>
+    <span><b>Esc</b> undo move</span>
+    <span><b>Space</b> wait</span>
+    <span><b>Tab</b> next unit</span>
+    <span class="hint-right">Forest &amp; forts blunt attacks · flank for +hit · hills extend bows</span>
+  </footer>
+</div>
+
+<div id="overlay" class="hidden"></div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
